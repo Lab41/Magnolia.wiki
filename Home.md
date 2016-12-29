@@ -43,6 +43,7 @@ This project will be primarily an analysis of cost functions (in supervised and 
 The following will be implemented from scratch.
 
 | **Supervised Methods Cost Functions** | **Weeks 1 and 2 and 3** |
+| ------------------------------------- | ------------------------------------- |
     - Inverse problem
     - Gradient descent
     - Neural networks
