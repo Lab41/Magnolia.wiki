@@ -9,7 +9,7 @@ Understanding cost functions. Do we want to minimize an error with respect to so
 ## Syllabus:
 
 | Week Number | General Approach | Specific Implementations |
-|:---:|---|---|
+|:---:|:---:|---|
 | [**1, 2, and 3**](Weeks-1-to-3) | **Supervised Methods Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation</li></ul>|
 | [**4 and 5**](Weeks-4-to-5) | **Unsupervised Cost Functions** | <ul><li>ICA and variants (e.g., RICA)</li><li>Beamforming</li></ul>|
 | [**6 and 7**](Weeks-6-to-7) |  | <ul><li>Deep ICA</li><li>GANs with ICA Cost</li></ul>|
