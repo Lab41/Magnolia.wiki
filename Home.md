@@ -49,7 +49,7 @@ In addition to independent research, each week, we'll be entertaining implementa
 
 | Week Number | General Approach | Specific Implementations |
 |---|---|---|
-| [**1, 2, and 3**](Weeks-1-to-3) | **Supervised Methods Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation>/li></ul>|
+| [**1, 2, and 3**](Weeks-1-to-3) | **Supervised Methods Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation</li></ul>|
 | **4 and 5** | **Unsupervised Cost Functions** | <ul><li>ICA and variants (e.g., RICA)</li><li>Beamforming</li></ul>|
 | **6 and 7** |  | <ul><li>Deep ICA</li><li>GANs with ICA Cost</li></ul>|
 | **8 and 9** | **Recurrent Methods** | <ul><li>CLDNNs (Sainath et al)</li><li>LSTM+RICA Cost</li></ul>|
