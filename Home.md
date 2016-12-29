@@ -48,8 +48,8 @@ Each teammate will focus on independent research, though work will depend intima
 In addition to independent research, each week, we'll be entertaining implementations from scratch in order to have better control over our software and have a better understanding of the approaches. Each week, we'll have educational sessions focused on the following topics in the context of acoustic signal processing and acoustic machine learning.
 
 | Week Number | General Approach | Specific Implementations |
-|---|---|---|
-| [**1, 2, and 3**](Weeks-1-to-3) | **Supervised Methods Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation</li></ul>|
-| **4 and 5** | **Unsupervised Cost Functions** | <ul><li>ICA and variants (e.g., RICA)</li><li>Beamforming</li></ul>|
-| **6 and 7** |  | <ul><li>Deep ICA</li><li>GANs with ICA Cost</li></ul>|
-| **8 and 9** | **Recurrent Methods** | <ul><li>CLDNNs (Sainath et al)</li><li>LSTM+RICA Cost</li></ul>|
+|:---:|:---:|---|
+| [**1, 2, and 3**](Weeks-1-to-3) | **Supervised Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation</li></ul>|
+| [**4 and 5**](Weeks-4-to-5) | **Unsupervised Cost Functions** | <ul><li>ICA and variants (e.g., RICA)</li><li>Beamforming</li></ul>|
+| [**6 and 7**](Weeks-6-to-7) |  | <ul><li>Deep ICA</li><li>GANs with ICA Cost</li></ul>|
+| [**8 and 9**](Weeks-8-to-9) | **Recurrent Methods** | <ul><li>CLDNNs (Sainath et al)</li><li>LSTM+RICA Cost</li></ul>|
