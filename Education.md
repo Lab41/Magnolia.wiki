@@ -5,3 +5,12 @@ The serve as a means to of this will not only enable you to read 80% of the pape
 ## Approach:
 
 Understanding cost functions. Do we want to minimize an error with respect to some criteria? Do we want to normalize or regularize to induce some kind of sparse solution? Do we want to optimize for maximum entropy? Or is it
+
+## Syllabus:
+
+| Week Number | General Approach | Specific Implementations |
+|---|---|---|
+| [**1, 2, and 3**](Weeks-1-to-3) | **Supervised Methods Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation</li></ul>|
+| **4 and 5** | **Unsupervised Cost Functions** | <ul><li>ICA and variants (e.g., RICA)</li><li>Beamforming</li></ul>|
+| **6 and 7** |  | <ul><li>Deep ICA</li><li>GANs with ICA Cost</li></ul>|
+| **8 and 9** | **Recurrent Methods** | <ul><li>CLDNNs (Sainath et al)</li><li>LSTM+RICA Cost</li></ul>|
