@@ -10,13 +10,20 @@ The resulting algorithms of interest will be a mix of ICA and simulated beamform
 
 ## Dataset and Collection
 
-Sampling rate at 48kHz, but we can apply anti-aliasing and subsampling to simulate lower rate capture devices. Microphones are omnidirectional.
+Sampling rate at 48kHz, but we can apply anti-aliasing and subsampling to simulate lower rate capture devices. Microphones are omnidirectional. 
 
+Necessary equipment:
+- Microphone
+  - LAV microphones (lapel)
+  - Omni-directional microphones
+  - Vesper microphones and microphone arrays
+- Audio interface board, XR-18
 
 ## Collaboration Efforts
 
 - **Microphone Equipment**
   - Lab41 POC: Abhinav Ganesh
+  - [Vesper](mailto:vesper@vesper.com)
   - GELB Music (Redwood City) [Riley Bradley](mailto:riley@gelbmusic.com), 650-365-8878
   - [Notes from Meetings](micequipment.md)
 - **Acoustic Modeling**
