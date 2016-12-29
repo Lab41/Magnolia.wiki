@@ -2,9 +2,9 @@
 
 We will focus on three independent problems. These are:
 
-1. Removing a source (whose location is static) that is dynamic and loud
-2. Multiple moving sources (i.e., the channel changes with time)
-3. Standoff distance acoustic enhancement (dynamic gain adjustment in low SNR)
+1. Removing a source (whose location is static) that is dynamic and loud. [**Source Removal Details**](sourceremove.md)
+2. Multiple moving sources (i.e., the channel changes with time) [**Moving Sources Details**](movingsource.md)
+3. Standoff distance acoustic enhancement (dynamic gain adjustment in low SNR) [**Standoff Distance**](standoff.md)
 
 The resulting algorithms of interest will be a mix of ICA and simulated beamforming methods.
 
@@ -12,14 +12,6 @@ The resulting algorithms of interest will be a mix of ICA and simulated beamform
 
 Sampling rate at 48kHz, but we can apply anti-aliasing and subsampling to simulate lower rate capture devices. Microphones are omnidirectional.
 
-For the individual problems, please see  
-
-1. [**Source Removal Details**](sourceremove.md)
-  - Lab41 POC: Karl Ni
-2. [**Moving Sources Details**](movingsource.md)
-  - Lab41 POC: Patrick Callier & Abhinav Ganesh
-3. [**Standoff Distance**](standoff.md)
-  - Time Permitting
 
 ## Collaboration Efforts
 
@@ -40,26 +32,17 @@ For the individual problems, please see
 
 This project will be primarily an analysis of cost functions (in supervised and unsupervised settings) that can be used in order to denoise and isolate signals.
 
-The following will be implemented from scratch.
+### Approaches and Exercises
 
-| **Supervised Methods Cost Functions** | **Weeks 1 and 2 and 3** |
-| ------------------------------------- | ------------------------------------- |
-    - Inverse problem
-    - Gradient descent
-    - Neural networks
-    - Backpropagation
-- **Unsupervised Cost Functions** 
-  - **Weeks 4 and 5**
-    - Independent Components Analysis and Beamforming
-    - Adversarial Training for Feature Extraction
-  - **Week 6 and 7** 
-    - Deep ICA and Deep Reconstruction ICA
-- **Recurrent Methods for Neural Networks**
-  - **Week 8**
-- **Joint space/time convolutions**
-  - **Week 9**
-    - Convolutional LSTM Fully Connected Neetworks - CLDNNs
-      - (Sainath et al)
-  - ** Week 10**
-    - Positionally Invariant Neural Networks
-- **Neural Network Tuning and Data Augmentation**
+Each teammate will focus on independent research, though work will depend intimately on techniques that are jointly derived. At the end of the challenge, each teammate will write a technical report to include review materials gleaned from the below subsection.
+
+### Educational Materials
+
+In addition to independent research, each week, we'll be entertaining implementations from scratch in order to have better control over our software and have a better understanding of the approaches. Each week, we'll have educational sessions focused on the following topics in the context of acoustic signal processing and acoustic machine learning.
+
+| Week Number | General Approach | Specific Implementations |
+|---|---|---|
+| **1, 2, and 3** | **Supervised Methods Cost Functions** | <ul><li>Inverse Problem</li><li>Gradient Descent</li><li>Backpropagation>/li></ul>|
+| **4 and 5** | **Unsupervised Cost Functions** | <ul><li>ICA and variants (e.g., RICA)</li><li>Beamforming</li></ul>|
+| **6 and 7** |  | <ul><li>Deep ICA</li><li>GANs with ICA Cost</li></ul>|
+| **8 and 9** | **Recurrent Methods** | <ul><li>CLDNNs (Sainath et al)</li><li>LSTM+RICA Cost</li></ul>|
