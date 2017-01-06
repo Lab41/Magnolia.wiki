@@ -1,9 +1,9 @@
 # Magnolia
 
-We will focus on three independent problems. These are:
+Recordings of speech made in noisy environments are hard to extract information from, but signal processing techniques show some promise in removing or mitigating certain sources of noise. We will focus on three independent problems. These are:
 
 1. Removing a source (whose location is static) that is dynamic and loud. [**Source Removal Details**](sourceremove.md)
-2. Multiple moving sources (i.e., the channel changes with time) [**Moving Sources Details**](movingsource.md)
+2. Multiple moving sources (i.e., the channel changes with time) [**Moving Sources Details**](Moving Sources)
 3. Standoff distance acoustic enhancement (dynamic gain adjustment in low SNR) [**Standoff Distance**](standoff.md)
 
 The resulting algorithms of interest will be a mix of ICA and simulated beamforming methods.
