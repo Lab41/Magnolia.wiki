@@ -4,7 +4,7 @@
 
 ### Convolutive frequency-domain BSS
 
-2011 Sawada Paper
+Sawada, Hiroshi, Shoko Araki, and Shoji Makino. [Underdetermined Convolutive Blind Source Separation via Frequency Bin-wise Clustering and Permutation Alignment](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.706.1937&rep=rep1&type=pdf). IEEE Transactions on Audio, Speech, and Language Processing 19.3 (2011): 516-527.
 
 ## Bibliography
 
