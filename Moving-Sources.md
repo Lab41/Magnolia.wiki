@@ -1,5 +1,11 @@
 # Blind Source Separation for Moving Sources
 
+## Techniques
+
+### Convolutive frequency-domain BSS
+
+2011 Sawada Paper
+
 ## Bibliography
 
 Mukai, Ryo, H. Sawada, S. Araki, S. Makino. 2006. [Frequency Domain Blind Source Separation of Many Speech Signals Using Near-field and Far-field Models](http://www.kecl.ntt.co.jp/icl/signal/mukai/paper/mukai_ejasp2006.pdf). EURASIP Journal on Applied Signal Processing, Article ID 83683. doi:10.1155/ASP/2006/83683
